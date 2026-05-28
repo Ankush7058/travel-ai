@@ -1,62 +1,136 @@
-# AI Travel Itinerary Generator
+# TravelAI ✈️  
+### AI-Powered Travel Itinerary Generator (MERN + Gemini AI)
 
-A production-ready MERN + AI application where users upload travel booking documents, OCR extracts text, Gemini converts it into structured data, and the app generates a shareable travel itinerary.
+Live Demo:  
+Frontend → https://travel-ai-dun-tau.vercel.app
+Backend → https://travel-ai-psfi.onrender.com
 
-## Stack
+GitHub Repository:  
+https://github.com/Ankush7058/travel-ai
 
-Frontend: React Vite, Tailwind CSS, Axios, React Router, Framer Motion, React Hot Toast  
-Backend: Node.js, Express.js, MongoDB Atlas, JWT, Multer, Tesseract OCR, Gemini API  
-Deployment: Vercel, Render, MongoDB Atlas
+---
 
-## Current Phase Included
+# 📌 Overview
 
-- Professional folder structure
-- Backend Express architecture
-- MongoDB connection
-- JWT register/login/profile API
-- Password hashing with bcrypt
-- Protected frontend routes
-- Session persistence using localStorage
-- Modern responsive landing, login, register, dashboard UI
+TravelAI is a full-stack MERN + AI web application that allows users to upload travel booking documents such as flight tickets, hotel bookings, train/bus tickets, PDFs, or images and automatically generates an AI-powered travel itinerary using Gemini AI.
 
-## Run Locally
+The application extracts travel information using OCR, processes the extracted content using AI, and creates a structured day-wise itinerary with trip summaries, transport details, and budget insights.
 
-### Backend
+---
+
+# 🚀 Features
+
+## 🔐 Authentication
+- JWT-based Login/Register system
+- Protected routes
+- Persistent login sessions
+- Secure API authorization
+
+## 📄 Travel Document Upload
+- Upload PDFs and images
+- Drag & drop upload support
+- Multiple file upload support
+- File validation and size restrictions
+
+## 🤖 OCR + AI Processing
+- OCR text extraction from uploaded documents
+- AI-powered itinerary generation using Gemini AI
+- Automatic travel detail detection
+
+## 🗺️ AI Itinerary Generation
+Automatically generates:
+- Day-wise travel plan
+- Activities
+- Food recommendations
+- Travel tips
+- Budget summaries
+
+## 📚 Itinerary Management
+- Save itineraries in MongoDB Atlas
+- View itinerary history
+- Delete itineraries
+- Public itinerary sharing
+
+## 🔗 Sharing Features
+- Public shareable links
+- WhatsApp sharing
+- Telegram sharing
+- Gmail sharing
+- Copy link functionality
+
+## 📥 PDF Export
+- Download itinerary as PDF
+
+## ☁️ Cloudinary Integration
+- Cloud-based document storage
+
+---
+
+# 🛠️ Tech Stack
+
+## Frontend
+- React.js
+- Tailwind CSS
+- Axios
+- React Router DOM
+
+## Backend
+- Node.js
+- Express.js
+- JWT Authentication
+- Multer
+
+## Database
+- MongoDB Atlas
+
+## AI + OCR
+- Gemini AI API
+- Tesseract OCR
+
+## Cloud Storage
+- Cloudinary
+
+## Deployment
+- Vercel
+- Render
+
+---
+
+# ⚙️ Installation & Setup
+
+## Backend
 
 ```bash
 cd backend
 npm install
-cp .env.example .env
 npm run dev
 ```
 
-### Frontend
+## Frontend
 
 ```bash
 cd frontend
 npm install
-cp .env.example .env
 npm run dev
 ```
 
-## API Routes
+---
 
-### Auth
+# 🎯 Bonus Features Implemented
 
-- POST `/api/auth/register`
-- POST `/api/auth/login`
-- GET `/api/auth/me`
+✅ Drag & Drop Uploads  
+✅ Cloudinary Integration  
+✅ Public Share Links  
+✅ PDF Download  
+✅ Professional UI/UX  
+✅ Mobile Responsive Design  
+✅ Social Sharing  
+✅ AI-powered Travel Planning  
 
-## Next Phase
+---
 
-- Upload model
-- Itinerary model
-- Multer upload middleware
-- Drag-and-drop frontend upload
-- OCR text extraction
-- Gemini JSON extraction
-- AI itinerary generation
-- History dashboard
-- Public share page
-- PDF export
-- Deployment
+# 👨‍💻 Developed By
+
+Ankush Pandit
+
+MERN Stack Developer | AI Enthusiast
